@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "hebrew-autofix",
+  "version": "1.0.0",
+  "description": "Detects prompts accidentally typed with the keyboard in Hebrew layout, reinterprets them as the intended English text, and switches the macOS input source back to English.",
+  "author": {
+    "name": "Lior Neudorfer",
+    "email": "liorus@gmail.com"
+  },
+  "homepage": "https://github.com/liorn/claude-code-hebrew-autofix",
+  "hooks": "./hooks/hooks.json"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "hebrew-autofix",
+  "owner": {
+    "name": "Lior Neudorfer"
+  },
+  "plugins": [
+    {
+      "name": "hebrew-autofix",
+      "source": "./",
+      "description": "Fixes prompts accidentally typed with the keyboard in Hebrew layout and switches the macOS input source back to English."
+    }
+  ]
+}
